@@ -1,0 +1,24 @@
+{
+  "version": "1.1",
+  "workspace": "ai-research-governance",
+  "generated_at_utc": "2026-04-01T00:00:00Z",
+  "current_objective": "Pilot the AI Research governance process in a clean workspace",
+  "experiments": [
+    {
+      "experiment_id": "pilot_init_2026_04_01",
+      "session_id": "minimax_pilot_init_20260401_01",
+      "family": "governance_pilot",
+      "title": "Initialize AI Research Pilot workspace",
+      "what_changed": "Created pilot workspace with full governance scaffold",
+      "key_findings": "Workspace structure validated: Policy + Validator + Registry + Log all present",
+      "verdict": "pass",
+      "status": "complete",
+      "linked_to": null,
+      "created_by": "minimax",
+      "created_at": "2026-04-01T00:00:00Z",
+      "next_action": "Run a full session: write Change Plan -> bootstrap -> finalize -> commit",
+      "windows_tested": [],
+      "notes": "Initial pilot setup. All core components are in place."
+    }
+  ]
+}

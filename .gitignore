@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Generated artifacts (regenerable outputs)
+*.output.json
+*.debug.json
+data/outputs/
+data/debug/
+
+# IDE
+.vscode/
+.idea/
+
+# Git
+.git/

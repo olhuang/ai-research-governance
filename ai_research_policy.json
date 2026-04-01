@@ -1,0 +1,95 @@
+{
+  "version": "1.0",
+  "workspace": "ai-research-governance",
+  "policy_file": "PILOT_POLICY.md",
+  "generated_files": [
+    "docs/RESEARCH_HANDOFF.md",
+    "docs/NEXT_ACTION.md",
+    "ai-research-state.json"
+  ],
+  "generated_files_strict": true,
+  "finalize_required_updates": [
+    "docs/RESEARCH_LOG.md"
+  ],
+  "commit_required_updates": [
+    "docs/RESEARCH_LOG.md"
+  ],
+  "bootstrap_required_files": [
+    "PILOT_README.md",
+    "PILOT_POLICY.md",
+    "AI_RESEARCH_BOOTSTRAP_PROMPT.md",
+    "ai_research_policy.json",
+    "docs/RESEARCH_LOG.md",
+    "docs/RESEARCH_HANDOFF.md",
+    "docs/NEXT_ACTION.md",
+    "data/registries/experiment_registry.json",
+    "data/registries/hypothesis_registry.json",
+    "scripts/validate_session.py",
+    "scripts/generate_handoff.py"
+  ],
+  "registry": {
+    "experiment_file": "data/registries/experiment_registry.json",
+    "hypothesis_file": "data/registries/hypothesis_registry.json"
+  },
+  "research_tracked_patterns": [
+    "PILOT_POLICY.md",
+    "PILOT_README.md",
+    "ai_research_policy.json",
+    "ai-research-state.json",
+    "docs/**/*.md",
+    "data/registries/*.json",
+    "scripts/*.py"
+  ],
+  "spec_files": [
+    "SPEC.md",
+    "SPEC_INDEX.md"
+  ],
+  "spec_tracked_patterns": [
+    "scripts/*.py",
+    "docs/**/*.md",
+    "data/registries/*.json",
+    "PILOT_*.md",
+    "AI_RESEARCH_BOOTSTRAP_PROMPT.md",
+    "SPEC.md",
+    "SPEC_INDEX.md",
+    "ai_research_policy.json"
+  ],
+  "auto_discover_spec_tracked": true,
+  "auto_discover_scan_root": ".",
+  "spec_consistency": {
+    "require_spec_section_in_change_plan": true,
+    "require_spec_update_in_session_close": true,
+    "enforce_on_finalize": true,
+    "enforce_on_commit": true
+  },
+  "spec_index": "SPEC_INDEX.md",
+  "layer_boundaries": {
+    "layer1_safe": [
+      "scripts/",
+      "docs/",
+      "data/"
+    ],
+    "layer2_guarded": []
+  },
+  "session_id": {
+    "format": "{model_id}_{topic}_{YYYYMMDD}_{sequence}",
+    "example": "minimax_overlay_v2_20260401_01",
+    "model_id_required": true,
+    "sequence_padding": 2
+  },
+  "log_entry_format": {
+    "requires_session_header": true,
+    "session_header": "<!-- SESSION: {session_id} -->",
+    "change_plan_requires": ["session_id", "expected_outcome"],
+    "session_close_requires": ["session_id", "actual_outcome", "verdict"]
+  },
+  "verdict_values": [
+    "pass",
+    "fail",
+    "inconclusive",
+    "dropped",
+    "continue",
+    "pause",
+    "promote_to_layer2_candidate"
+  ]
+}

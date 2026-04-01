@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "generated_at_utc": "2026-04-01T06:23:58.517679+00:00",
+  "workspace": "ai-research-governance",
+  "total_experiments": 1,
+  "pass_count": 1,
+  "fail_count": 0,
+  "inconclusive_count": 0,
+  "latest_experiment": "pilot_init_2026_04_01",
+  "current_objective": "Pilot the AI Research governance process in a clean workspace",
+  "one_line_next_action": "Run a full session: write Change Plan -> bootstrap -> finalize -> commit",
+  "session_resume_status": "working_tree_dirty",
+  "pending_change_plans": 0,
+  "pending_session_ids": [],
+  "paths": {
+    "registry": "data\\registries\\experiment_registry.json",
+    "handoff": "docs\\RESEARCH_HANDOFF.md",
+    "next_action": "docs\\NEXT_ACTION.md",
+    "state": "ai-research-state.json",
+    "workspace_root": "."
+  }
+}

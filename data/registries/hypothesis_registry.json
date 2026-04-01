@@ -1,0 +1,23 @@
+{
+  "version": "1.0",
+  "workspace": "ai-research-governance",
+  "generated_at_utc": "2026-04-01T00:00:00Z",
+  "hypotheses": [
+    {
+      "hypothesis_id": "hyp_pilot_01",
+      "what": "The 4-phase (Plan/Bootstrap/Finalize/Commit) workflow can be enforced by a validator script",
+      "expected_outcome": "Any session that skips Phase 1 (Change Plan) will fail Phase 3 (finalize)",
+      "status": "testing",
+      "linked_experiment": "pilot_init_2026_04_01",
+      "created_at": "2026-04-01T00:00:00Z"
+    },
+    {
+      "hypothesis_id": "hyp_pilot_02",
+      "what": "Generated state files (HANDOFF.md, NEXT_ACTION.md) can be protected from manual edits by a validator check",
+      "expected_outcome": "Manual edit of a generated file will produce a finalize warning",
+      "status": "planned",
+      "linked_experiment": null,
+      "created_at": "2026-04-01T00:00:00Z"
+    }
+  ]
+}
